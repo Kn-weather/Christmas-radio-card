@@ -1,5 +1,6 @@
 {
     "name": "Christmas Radio Card",
     "render_readme": true,
-    "homeassistant": "2024.1.0"
+    "homeassistant": "2024.1.0",
+    "filename": "christmas-radio-card.js"
 }
